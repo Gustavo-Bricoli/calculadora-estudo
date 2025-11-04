@@ -1,0 +1,88 @@
+<html>
+    <body>
+        <head>
+            <title>Calculadora teste</title>
+            <meta charset="UTF-8">
+            <link rel="stylesheet" href="stylesheet.css">
+            
+        </head>
+        <section id="calculadora">
+            <div id="displayContainer">
+                <h1 id="displayText">0</h1>
+            </div>
+            <div id="btnsContainer">
+                <div class="btnRow smRow">
+                    <button onclick='handleInteraction("(")' class="btn">
+                        <p>(</p>
+                    </button>
+                    <button onclick='handleInteraction(")")' class="btn">
+                        <p>)</p>
+                    </button>
+                    <button onclick="handleInteraction('%')" class="btn" id="%">
+                        <p>%</p>
+                    </button>
+                    <button onclick="handleReset()" class="btn" id="AC">
+                        <p>AC</p>
+                    </button>
+                </div>
+                <div class="btnRow">
+                    <button onclick="handleInteraction(7)" class="btn" id="7">
+                        <p>7</p>
+                    </button>
+                    <button onclick="handleInteraction(8)" class="btn" id="8">
+                        <p>8</p>
+                    </button>
+                    <button onclick="handleInteraction(9)" class="btn" id="9">
+                        <p>9</p>
+                    </button>
+                    <button onclick="handleInteraction('/')" class="btn" id="/">
+                        <p>÷</p>
+                    </button>
+                </div>
+                <div class="btnRow">
+                    <button onclick="handleInteraction(4)" class="btn" id="4">
+                        <p>4</p>
+                    </button>
+                    <button onclick="handleInteraction(5)" class="btn" id="5">
+                        <p>5</p>
+                    </button>
+                    <button onclick="handleInteraction(6)" class="btn" id="6">
+                        <p>6</p>
+                    </button>
+                    <button onclick="handleInteraction('*')" class="btn" id="*">
+                        <p>x</p>
+                    </button>
+                </div>
+                <div class="btnRow">
+                    <button onclick="handleInteraction(1)" class="btn" id="1">
+                        <p>1</p>
+                    </button>
+                    <button onclick="handleInteraction(2)" class="btn" id="2">
+                        <p>2</p>
+                    </button>
+                    <button onclick="handleInteraction(3)" class="btn" id="3">
+                        <p>3</p>
+                    </button>
+                    <button onclick="handleInteraction('-')" class="btn" id="-">
+                        <p>-</p>
+                    </button>
+                </div>
+                <div class="btnRow lstRow">
+                    <button onclick="handleInteraction(0)" class="btn" id="0">
+                        <p>0</p>
+                    </button>
+                    <button onclick="handleInteraction('.')" class="btn" id=".">
+                        <p>.</p>
+                    </button>
+                    <button onclick="handleSolve()" class="btn" id="=">
+                        <p>=</p>
+                    </button>
+                    <button onclick="handleInteraction('+')" class="btn" id="+">
+                        <p>+</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+        </body>
+    <script src="index.js"></script>
+</html>
